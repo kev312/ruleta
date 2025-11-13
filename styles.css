@@ -1,0 +1,74 @@
+/* Fondo y estructura general */
+body {
+  background: #f4f4f4;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+
+h1 {
+  margin-bottom: 20px;
+}
+
+/* Ruleta */
+#canvas {
+  display: block;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Controles */
+#inputs {
+  margin-top: 25px;
+}
+
+textarea {
+  width: 320px;
+  height: 120px;
+  font-size: 14px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  resize: none;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Botón */
+button {
+  margin-top: 15px;
+  padding: 10px 25px;
+  background: #0078d7;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #005fa3;
+}
+
+/* Resultado */
+#resultado {
+  font-size: 1.4em;
+  font-weight: bold;
+  margin-top: 25px;
+}
